@@ -38,6 +38,7 @@ export function buildOpenApiSpec(baseUrl) {
         "Use FREE GET /api/tax-rules or GET /api/preview for instant tax & fee calculations, or GET /api/invoice.pdf for browser download. Use PAID GET/POST /api/invoice-pdf ($0.005 Base USDC via x402) for machine-verified JSON + PDF base64 + SHA-256 receipts.",
       contact: {
         name: "GeWenbo (gewenbo.eth)",
+        email: "gewenbo888@gmail.com",
         url: "https://psyverse.fun/payment",
       },
     },
