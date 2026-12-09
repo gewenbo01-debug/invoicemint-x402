@@ -1,0 +1,30 @@
+{
+  "name": "invoicemint-x402",
+  "version": "1.0.0",
+  "description": "Zero-dependency deterministic A4 PDF Invoice & Crypto/Fiat Receipt engine with 28-jurisdiction EU VAT/GST/W-8BEN compliance checker, Stripe fee savings calculator, $19 Billing Kit ZIP, CLI/stdio MCP & $0.005 Base USDC x402 API.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "invoicemint": "./bin/cli.mjs",
+    "invoicemint-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "invoice-pdf",
+    "vat-calculator",
+    "reverse-charge",
+    "usdc-invoice",
+    "stripe-alternative",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
