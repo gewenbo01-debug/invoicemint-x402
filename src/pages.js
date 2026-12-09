@@ -212,7 +212,8 @@ ${CANONICAL_URL}/mcp</pre>
         <a href="/.well-known/mcp.json">mcp.json</a> ·
         <a href="/llms.txt">llms.txt</a> ·
         <a href="/report?sellerCountry=US&buyerCountry=DE&amount=3000">Sample Report</a> ·
-        <a href="${REPO_URL}">GitHub</a>
+        <a href="${REPO_URL}">GitHub</a> ·
+        <a href="https://glama.ai/mcp/connectors/io.github.gewenbo01-debug/invoicemint-x402">Glama MCP</a>
       </p>
     </div>
   </div>

@@ -81,7 +81,7 @@ export function buildOpenApiSpec(baseUrl) {
           summary: "Generate deterministic A4 PDF invoice (base64 + SHA-256 + compliance) ($0.005 Base USDC via x402)",
           "x-payment-info": {
             protocols: [{ x402: { network: "eip155:8453", asset: "USDC" } }],
-            price: { mode: "fixed", amount: PRICING.invoicePdfUsd, currency: "USD" },
+            price: { mode: "fixed", amount: String(PRICING.invoicePdfUsd), currency: "USD" },
           },
           parameters: [
             { name: "sellerName", in: "query", required: false, schema: { type: "string" } },
