@@ -1,5 +1,7 @@
 # InvoiceMint x402 · 确定性 A4 PDF 发票与跨境税务合规引擎
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-invoicemint-x402-e5e13491/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-invoicemint-x402-e5e13491)
+
 Zero-dependency pure-Node A4 PDF 1.4 invoice generator (<5ms, zero Chromium), 28-jurisdiction EU VAT/GST/W-8BEN compliance engine, Stripe fee savings calculator, `$19` Sovereign Billing Kit ZIP, local `stdio`/remote Streamable HTTP MCP, and `$0.005` Base USDC x402 API.
 
 ## Links
